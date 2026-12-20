@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combat de mousserons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Combat de mousserons</h1>
+        <p>Que le meilleur chapeau l'emporte</p>
+    </header>
+
+    <main>
+        <div class="arene">
+            <div class="combattant">
+                <h2 id="nom1"></h2>
+                <img id="image1" src="Image/Amanite.png" alt="Amanite">
+                <div class="barre" id="barre1"></div>
+                <p class="pv"><span id="pv1"></span> PV</p>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="combattant">
+                <h2 id="nom2"></h2>
+                <img id="image2" src="Image/Charbonnette.png..webp" alt="Charbonnette">
+                <div class="barre" id="barre2"></div>
+                <p class="pv"><span id="pv2"></span> PV</p>
+            </div>
+        </div>
+
+        <div class="boutons">
+            <button id="boutonTour">Jouer un tour</button>
+            <button id="boutonCombat">Combat entier</button>
+            <button id="boutonRecommencer">Recommencer</button>
+        </div>
+
+        <div id="resultat"></div>
+
+        <div id="journal"></div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
